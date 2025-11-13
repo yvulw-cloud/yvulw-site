@@ -44,7 +44,7 @@ export function Contact() {
     location: "당신의 위치",
     workTime: "평일 09:00 - 18:00",
     responseTime: "24시간 이내 응답",
-    sectionTitle: "연락처",
+    sectionTitle: "Contact",
     sectionSubtitle: "프로젝트 문의나 협업 제안을 기다리고 있습니다. 편하신 방법으로 연락주세요!",
     qrTitle: "QR 코드로 연락처 저장",
     qrSubtitle: "스캔하면 연락처가 자동으로 저장됩니다",
@@ -56,7 +56,28 @@ export function Contact() {
   }
   
   // 소셜 링크 기본값 (배열 형태로 변경)
-  const defaultSocialLinks: { name: string; icon: string; url: string }[] = []
+  const defaultSocialLinks: { name: string; icon: string; url: string }[] = [
+    {
+      "name": "Mail",
+      "icon": "mail",
+      "url": "yvulw@naver.com"
+    },
+    {
+      "name": "새 링크",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/iyvulw"
+    },
+    {
+      "name": "새 링크",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@yvulw"
+    },
+    {
+      "name": "새 링크",
+      "icon": "discord",
+      "url": "https://blog.naver.com/iyvulw"
+    }
+  ]
   
   const [contactInfo, setContactInfo] = useState(defaultInfo)
   const [socialLinks, setSocialLinks] = useState(defaultSocialLinks)
